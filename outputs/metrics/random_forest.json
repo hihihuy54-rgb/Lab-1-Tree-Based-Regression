@@ -1,0 +1,15 @@
+{
+  "model": "Random Forest",
+  "MAE": 43.842,
+  "RMSE": 53.9043,
+  "R2": 0.4516,
+  "CV_RMSE": 58.3017,
+  "time_seconds": 10.79,
+  "best_params": {
+    "max_depth": 5,
+    "min_samples_leaf": 3,
+    "n_estimators": 150
+  },
+  "n_train": 353,
+  "n_test": 89
+}
